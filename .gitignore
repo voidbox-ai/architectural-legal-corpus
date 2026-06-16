@@ -1,0 +1,20 @@
+# OS / 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Node (tools/ 는 의존성 없음 — 만일을 대비)
+node_modules/
+npm-debug.log*
+
+# 비밀키 — OC 키가 담긴 로컬 설정 (절대 커밋 금지)
+tools/config.local.js
+.env
+
+# 임시/작업 파일
+*.tmp
+~$*
+.cache/
